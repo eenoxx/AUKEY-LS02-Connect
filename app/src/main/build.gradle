@@ -1,0 +1,12 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.nox.aukeyls02'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.nox.aukeyls02'
+        minSdk 26
+        targetSdk 33
+        versionCode 3
+        versionName '0.3'
+    }
+}
